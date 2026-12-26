@@ -1,0 +1,11 @@
+model_a,model_b,n_both_correct,n_a_only_correct,n_b_only_correct,n_both_wrong,statistic,p_value,significant_at_0.05,test_type
+decision_tree,logistic_regression,16318,1797,90,144,1542.3614202437732,0.0,True,chi_square_corrected
+decision_tree,random_forest,18051,64,71,163,0.26666666666666666,0.6055766163353463,False,chi_square_corrected
+decision_tree,svm_rbf,17365,750,87,147,523.5890083632019,0.0,True,chi_square_corrected
+decision_tree,xgboost,18071,44,71,163,5.878260869565217,0.015328955539549272,True,chi_square_corrected
+logistic_regression,random_forest,16336,72,1786,155,1579.315931108719,0.0,True,chi_square_corrected
+logistic_regression,svm_rbf,16150,258,1302,639,697.3391025641025,0.0,True,chi_square_corrected
+logistic_regression,xgboost,16329,79,1813,128,1587.3620507399578,0.0,True,chi_square_corrected
+random_forest,svm_rbf,17390,732,62,165,563.6788413098237,0.0,True,chi_square_corrected
+random_forest,xgboost,18090,32,52,175,4.2976190476190474,0.0381657694588301,True,chi_square_corrected
+svm_rbf,xgboost,17390,62,752,145,583.1953316953317,0.0,True,chi_square_corrected
