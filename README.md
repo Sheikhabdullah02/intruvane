@@ -23,6 +23,12 @@ The public dataset has no IP addresses or times. Alerts could be matched to conn
 
 The live Snort run also produced only 12 alerts, all from a catch-all test rule. **The four custom rules in `rules/` never fired, so this doesn't show how well they work.**
 
+## Limits
+
+- The custom Snort rules are untested, for the reason above.
+- Alerts and connections are matched only roughly, so the mixed scores say more about the matching than about Snort.
+- All results come from one public dataset.
+
 ## Run it
 
 Download the IDS2025 dataset by Panigrahi and Borah and save it as `data/IDS2025.xlsx`.
