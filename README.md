@@ -1,4 +1,4 @@
-# Intruvane
+# Intruvane: Snort 3 rules and machine learning compared
 
 Do attack-detection rules and machine learning work better together? This project combines Snort 3 alerts with a trained model on 91,830 network connections.
 
